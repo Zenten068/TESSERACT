@@ -87,9 +87,9 @@ tesseract-password-analyzer/
 
 **Tesseract** is proudly developed by Team Cube, focusing on cybersecurity tools with exceptional user experience.
 ### Members
-**AMAN SAKLANI**
-**PRATIK KUMAR**
-**ARYAN BAGHEL**
+- **AMAN SAKLANI**
+- **PRATIK KUMAR**
+- **ARYAN BAGHEL**
 
 ## 🔥 Why Tesseract?
 
@@ -98,5 +98,6 @@ Named after the four-dimensional hypercube, **Tesseract** represents the multi-d
 **Stay secure, stay protected! 🛡️**
 
 ---
+
 
 
